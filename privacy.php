@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        color: #333;
+      }
+
+      h1 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+      }
+
+      h2 {
+        color: #34495e;
+        margin-top: 30px;
+      }
+
+      h3 {
+        color: #34495e;
+        margin-top: 20px;
+      }
+
+      .date {
+        font-style: italic;
+        color: #7f8c8d;
+        margin-bottom: 20px;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Privacy Policy</h1>
+    <div class="date">
+      <p>Last Updated: 03/14/25</p>
+    </div>
+
+    <p>
+      <span class="domain-placeholder">{domain}</span> ("Company," "we," "us,"
+      or "our") respects your privacy and is committed to protecting it through
+      this Privacy Policy. This policy describes how we collect, use, disclose,
+      and safeguard your information when you visit our website or interact with
+      our services.
+    </p>
+
+    <p>
+      By using this website, you consent to the data practices described in this
+      policy.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect information in the following categories:</p>
+
+    <h3>A. Personal Information You Provide</h3>
+    <p>
+      When you voluntarily submit information through forms or interactions on
+      the website, we may collect:
+    </p>
+    <ul>
+      <li>Full name</li>
+      <li>Email address</li>
+      <li>Phone number</li>
+      <li>Zip code, city, or state of residence</li>
+      <li>Age or general eligibility information (where applicable)</li>
+      <li>Information related to your inquiry or request</li>
+    </ul>
+
+    <h3>B. Information Collected Automatically</h3>
+    <p>When you access or use the website, we may automatically collect certain information, including:</p>
+    <ul>
+      <li>IP address</li>
+      <li>Browser type and version</li>
+      <li>Device type and operating system</li>
+      <li>Pages visited and referring URLs</li>
+      <li>Date and time of access</li>
+      <li>Cookie identifiers and similar online identifiers</li>
+    </ul>
+    <p>
+      This information is used for analytics, security, performance monitoring, and
+      compliance purposes.
+    </p>
+
+    <h3>C. Sensitive Personal Information</h3>
+    <p>We do not collect sensitive personal information, including but not limited to:</p>
+    <ul>
+      <li>Social Security numbers</li>
+      <li>Government-issued identification numbers</li>
+      <li>Bank account or payment card details</li>
+      <li>Biometric identifiers</li>
+      <li>Precise geolocation data</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>We use collected information for the following purposes:</p>
+    <ul>
+      <li>To provide requested information or services</li>
+      <li>To connect users with relevant insurance or benefit providers</li>
+      <li>To respond to inquiries or support requests</li>
+      <li>To improve website functionality and user experience</li>
+      <li>To conduct analytics and performance measurement</li>
+      <li>To comply with legal, regulatory, and compliance obligations</li>
+      <li>To prevent fraud, abuse, or malicious activity</li>
+    </ul>
+
+    <h2>3. Legal Basis for Processing (GDPR)</h2>
+    <p>
+      For users located in the European Economic Area (EEA), we process personal
+      data under the following legal bases:
+    </p>
+    <ul>
+      <li>Consent (when you submit information voluntarily)</li>
+      <li>Legitimate Interest (site analytics, security, fraud prevention)</li>
+      <li>Contractual Necessity (when providing requested services)</li>
+      <li>Legal Obligation (regulatory or compliance requirements)</li>
+    </ul>
+
+    <h2>4. Cookies and Tracking Technologies</h2>
+    <p>
+      We use cookies and similar tracking technologies to enable essential website functionality, analyze traffic and site usage, and improve performance and user experience.
+    </p>
+    <p>
+      These technologies may collect information such as IP address, browser type, device information, pages visited, referring URLs, and interaction data.
+    </p>
+    <p>
+      Where required by applicable law, we obtain user consent for cookies and tracking technologies via a visible consent mechanism.
+    </p>
+    <p>
+      Users may control or disable cookies through their browser or device settings. Please note that disabling cookies may limit certain features or functionality of the website.
+    </p>
+
+    <h2>5. Sharing of Information</h2>
+    <p>We may share information in the following circumstances:</p>
+    <ul>
+      <li>
+        With trusted service providers, vendors, or partners who perform
+        services on our behalf
+      </li>
+      <li>With insurance or benefits partners to fulfill user requests</li>
+      <li>To comply with legal obligations or lawful requests</li>
+      <li>
+        To protect the rights, safety, or property of users or the Company
+      </li>
+    </ul>
+    <p>
+      We do not knowingly sell personal information in the traditional sense.
+      However, certain data disclosures may be considered a "sale" or "sharing"
+      under applicable privacy laws.
+    </p>
+
+    <h2>6. Your Privacy Rights</h2>
+    <p>Depending on your location, you may have the right to:</p>
+    <ul>
+      <li>Request access to your personal data</li>
+      <li>Request correction or deletion of your data</li>
+      <li>Opt out of the sale or sharing of personal information</li>
+      <li>Limit or object to certain data processing</li>
+      <li>Withdraw consent at any time</li>
+    </ul>
+
+    <h3>California Residents (CCPA / CPRA)</h3>
+    <p>California residents have the right to:</p>
+    <ul>
+      <li>Know what personal information is collected</li>
+      <li>Request deletion of personal information</li>
+      <li>Opt out of the sale or sharing of personal information</li>
+      <li>Not be discriminated against for exercising privacy rights</li>
+    </ul>
+    <p>Requests may be submitted using the <a href="./contact.php" style="color: #3b82f6; text-decoration: underline;">contact us form</a>.</p>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain personal information only for as long as necessary to:</p>
+    <ul>
+      <li>Fulfill the purposes outlined in this policy</li>
+      <li>Comply with legal and regulatory requirements</li>
+      <li>Resolve disputes and enforce agreements</li>
+    </ul>
+    <p>
+      Retention periods vary depending on data type and purpose, typically
+      ranging from 12 to 36 months, unless longer retention is required by law.
+    </p>
+
+    <h2>8. Data Security</h2>
+    <p>
+      We implement reasonable administrative, technical, and physical safeguards
+      designed to protect personal information from unauthorized access, misuse,
+      or disclosure. However, no system is completely secure, and we cannot
+      guarantee absolute security.
+    </p>
+
+    <h2>9. Third-Party Websites</h2>
+    <p>
+      This website may contain links to third-party sites. We are not
+      responsible for the privacy practices or content of those third-party
+      websites.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>
+      This website is not intended for individuals under the age of 18. We do
+      not knowingly collect personal information from children.
+    </p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>
+      If we make material changes, we will update the "Last Updated" date at the top of this Privacy Policy and may provide additional notice as required by applicable law.
+    </p>
+
+    <h2>12. Contact Information</h2>
+    <p>
+      If you have questions about this Privacy Policy or wish to exercise your
+      privacy rights, please
+      <strong
+        ><a href="./contact.php" style="color: #3b82f6; text-decoration: underline"
+          >contact us</a
+        ></strong
+      >.
+    </p>
+
+    <script>
+      // Replace domain placeholder with: {domain} owned by Echopoint Group LLC
+      (function () {
+        const hostname = window.location.hostname;
+        const domain = hostname.replace(/^www\./, "") || "this website";
+        const ownedLabel = domain + " owned by Echopoint Group LLC";
+        const domainElements = document.querySelectorAll(".domain-placeholder");
+        domainElements.forEach((element) => {
+          let text = element.textContent;
+          if (text.includes("{domain}")) {
+            element.textContent = text.replace("{domain}", ownedLabel);
+          }
+        });
+      })();
+    </script>
+    <footer class="bg-gray-100 border-t border-t-1 border-t-gray-200 mt-24">
+      <div
+        class="mx-auto max-w-7xl overflow-hidden px-6 py-8 lg:px-8 text-sm sm:text-md leading-5 sm:leading-6 text-gray-500"
+        style="
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        "
+      >
+        <p>@2026 Echopoint Group LLC. All rights Reserved.</p>
+        <p class="text-center" style="color: #333">
+          <span>
+            <a href="./privacy.php">Privacy Policy</a> |
+            <a href="./terms.php">Terms &amp; Conditions</a> |
+            <a href="./contact.php">Contact Us</a>
+          </span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
