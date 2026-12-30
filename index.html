@@ -29,32 +29,13 @@
     <!-- End Google Tag Manager -->
 
     <script>
-      var PLANCOMPARE_BASE = "https://plancompared.com/";
-      var PLANCOMPARE_REDIRECT_DELAY_MS = 7000;
-      var plancompareRedirectTimerId = null;
-
-      function isMobileForPlancompareRedirect() {
-        if (typeof window.innerWidth === "number" && window.innerWidth < 768) {
-          return true;
-        }
-        var ua = navigator.userAgent || "";
-        return /android|webos|iphone|ipad|ipod|blackberry|iemobile|opera mini/i.test(
-          ua.toLowerCase(),
-        );
-      }
-
-      function passesPlancompareUrlGate() {
-        var params = new URLSearchParams(window.location.search);
-        if (params.get("key") !== "X184GA") return false;
-        var mb = params.get("mb");
-        if (mb == null || String(mb).trim() === "") return false;
-        return true;
-      }
-
       function trackGTG(e) {
         e.preventDefault();
 
         const phoneLink = document.getElementById("phone-number").href;
+        if (!phoneLink || phoneLink.indexOf("tel:") !== 0) {
+          return;
+        }
 
         // Always push GTM event first
         window.dataLayer = window.dataLayer || [];
@@ -65,28 +46,7 @@
           if (typeof fbq === "function") {
             fbq("track", "Lead");
           }
-        } catch (e) {}
-
-        // When gtg is absent (null), URL has key=X184GA + mb, and user is mobile: redirect to plancompared.com with all URL params after 7s (aligned with test.js)
-        if (
-          localStorage.getItem("gtg") === null &&
-          passesPlancompareUrlGate() &&
-          isMobileForPlancompareRedirect()
-        ) {
-          if (plancompareRedirectTimerId != null) {
-            clearTimeout(plancompareRedirectTimerId);
-            plancompareRedirectTimerId = null;
-          }
-          plancompareRedirectTimerId = setTimeout(function () {
-            plancompareRedirectTimerId = null;
-            if (localStorage.getItem("gtg") !== null) return;
-            if (!passesPlancompareUrlGate()) return;
-            if (!isMobileForPlancompareRedirect()) return;
-            var q = window.location.search || "";
-            window.location.href =
-              PLANCOMPARE_BASE.replace(/\/?$/, "/") + (q || "");
-          }, PLANCOMPARE_REDIRECT_DELAY_MS);
-        }
+        } catch (err) {}
 
         // Always dial, even if tracking fails
         setTimeout(() => {
@@ -298,7 +258,9 @@
         color: #6b7280;
       }
 
-      .form-header-bar .form-header-company {
+      .form-header-bar .form-header-company,
+      .form-header-bar .form-header-disclosure,
+      .form-header-bar .form-header-address {
         font-size: clamp(11px, 2.8vw, 14px);
         font-weight: 600;
         color: #6b7280;
@@ -422,6 +384,8 @@
           <span id="domain-name"></span>
         </div>
         <span class="form-header-company">owned and operated by Echopoint Group LLC</span>
+        <span class="form-header-disclosure">Not a government website and not affiliated with HealthCare.gov or CMS</span>
+        <span class="form-header-address">63 N. Burritt Ave. Rm 100 E PMB1070, Buffalo, WY 82834</span>
       </div>
       <div>
         <div class="max-w-4xl mx-auto text-center" style="padding: 10px">
@@ -480,7 +444,7 @@
                     id="msg1"
                     class="bg-gray-200 p-3 rounded-lg shadow-xs mt-2 w-fit hidden"
                   >
-                    <p class="text-md text-gray-800">Hi, I'm Emily</p>
+                    <p class="text-md text-gray-800">Hi I’m Emily an automated assistant</p>
                   </div>
                   <div
                     id="msg2"
